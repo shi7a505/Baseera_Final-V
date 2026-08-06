@@ -302,3 +302,4 @@ The extension stores your JWT token in Chrome's local storage after you log in v
 
 > **Note:** The extension performs **passive scanning only** — it reads page content and DOM without modifying anything or making requests on your behalf.
 
+# Update
